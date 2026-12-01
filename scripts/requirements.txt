@@ -45,7 +45,7 @@ es_core_news_sm @ https://github.com/explosion/spacy-models/releases/download/es
 google-cloud-aiplatform>=2.6.0
 openai>=3.37.0
 anthropic>=1.7.0
-cohere>=7.2.0
+cohere>=7.3.2
 mistralai>=3.2.0
 pdfminer.six>=20260107
 wikipedia-api>=0.16.0
