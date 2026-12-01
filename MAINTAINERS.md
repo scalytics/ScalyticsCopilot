@@ -1,5 +1,7 @@
 # Maintainers
 
+> **Retired — 1 December 2026.** This project is no longer maintained or accepting contributions. The repository and the guidance below are preserved for historical reference and independent forks; they do not imply ongoing support.
+
 This file defines maintainer responsibilities and review expectations for this repository.
 
 ## Maintainer Responsibilities

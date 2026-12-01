@@ -1,34 +1,13 @@
 # Security Policy
 
-## Supported Versions
+## Retired Project
 
-Security fixes are applied to the latest supported `main` branch release line.
-Older versions may not receive patches.
+Scalytics Copilot was retired on 1 December 2026. No versions are supported, and the project no longer provides security fixes, dependency updates, or security releases. New production deployments are not recommended.
+
+The repository is preserved as a read-only archive under its existing Apache 2.0 license. Operators of existing installations and maintainers of independent forks are responsible for their own security assessment and maintenance.
 
 ## Reporting a Vulnerability
 
-Please report suspected vulnerabilities privately.
+If you need to report a suspected vulnerability affecting a remaining Scalytics-operated deployment, contact `security@scalytics.io` privately. Do not include secrets or sensitive information in public reports.
 
-- Preferred: email `security@scalytics.io`
-- Include:
-  - affected component(s)
-  - reproduction steps or proof of concept
-  - impact assessment
-  - any suggested remediation
-
-Do not open public GitHub issues for vulnerabilities.
-
-## Response Expectations
-
-- Initial triage acknowledgment target: within 3 business days.
-- Status updates are provided as investigation proceeds.
-- Validated issues will be remediated and released based on severity and risk.
-
-## Disclosure
-
-We follow coordinated disclosure:
-
-- report received privately
-- issue validated and fixed
-- release shipped
-- public disclosure after fix availability
+There is no response-time or remediation commitment for this retired project.

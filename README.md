@@ -1,6 +1,10 @@
 # Scalytics Copilot
 
-[![CI](https://github.com/scalytics/ScalyticsCopilot/actions/workflows/ci.yml/badge.svg)](https://github.com/scalytics/ScalyticsCopilot/actions/workflows/ci.yml) [![Secrets Scan](https://github.com/scalytics/ScalyticsCopilot/actions/workflows/secrets-scan.yml/badge.svg)](https://github.com/scalytics/ScalyticsCopilot/actions/workflows/secrets-scan.yml)
+> **Retired — 1 December 2026**
+>
+> Scalytics Copilot is no longer maintained. Development, dependency updates, bug fixes, and security releases have ended. No versions are supported, and new production deployments are not recommended.
+>
+> This repository is preserved as a read-only archive for reference and independent forks. The source code, Git history, and Apache 2.0 license remain available. The documentation below describes the historical project and does not imply ongoing support.
 
 Scalytics Copilot is a private AI operations platform for organizations that need governance, deployment control, and auditability for GenAI workloads.
 
